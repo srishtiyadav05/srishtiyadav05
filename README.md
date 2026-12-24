@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=600&height=60&lines=Java+Developer;Full+Stack+Explorer;Problem+Solver;Creative+Thinker" />
 </p>
----
+
 
 ## 🌸 About Me
 
@@ -94,14 +94,15 @@ A mood-based music recommendation project that connects emotions with music disc
 
 ---
 
-## 🐍 My Contribution Journey
+## 🌃 My Coding Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srishtiyadav05&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
----
-
+<p align="center">
+  <i>Every commit is a step towards something bigger.</i>
+</p>
 ## 🤝 Let's Connect!
 
 <p align="center">
