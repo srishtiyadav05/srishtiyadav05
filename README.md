@@ -1,11 +1,10 @@
 # 👋 Hey there! I'm Srishti Yadav
 
-<h3 align="center">💻 Java Developer | Full Stack Developer | Computer Science Undergraduate</h3>
+<h3 align="center">💻 Java Developer | Full Stack Developer | Computer Science and Engineering Undergraduate</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality+%F0%9F%9A%80;Java+%7C+Web+Development+%7C+Problem+Solving;Learning%2C+Building+%26+Growing+Every+Day!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=600&height=60&lines=Java+Developer;Full+Stack+Explorer;Problem+Solver;Creative+Thinker" />
 </p>
-
 ---
 
 ## 🌸 About Me
@@ -13,7 +12,7 @@
 Hey! I'm **Srishti**, a Computer Science undergraduate passionate about software development, problem-solving, and building things that make a difference.
 
 - 🎓 Computer Science & Engineering Student
-- 💻 Interested in Java Development and Full Stack Development
+- 💻 Interested in Java Development,Full Stack Development and Data Science.
 - 🌱 Currently exploring DSA, Web Development and emerging technologies.
 - 🧠 Practicing Data Structures & Algorithms and sharpening my problem-solving skills.
 - 🚀 Love turning creative ideas into functional projects.
@@ -28,7 +27,7 @@ Hey! I'm **Srishti**, a Computer Science undergraduate passionate about software
 **Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,c,js,html,css,php" />
+<img src="https://skillicons.dev/icons?i=java,ts,js,html,css,php,django" />
 </p>
 
 **Frameworks & Technologies**
@@ -72,10 +71,6 @@ A mood-based music recommendation project that connects emotions with music disc
 
 **Tech:** HTML · CSS · JavaScript
 
-### 📔 Virtual Diary
-A personal digital diary concept with a romantic interface, designed for sharing memories, pictures and music.
-
-**Tech:** HTML · CSS · JavaScript
 
 ### 🌐 Web Development Projects
 - Responsive Landing Page
@@ -113,10 +108,10 @@ A personal digital diary concept with a romantic interface, designed for sharing
   <a href="https://github.com/srishtiyadav05">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/srishtiyadav05)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:srishtiyadav175@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
@@ -126,5 +121,5 @@ A personal digital diary concept with a romantic interface, designed for sharing
 </p>
 
 <p align="center">
-  <i>"The best way to predict the future is to create it."</i>
+  <i>"Be curious enough to question, brave enough to build, and patient enough to grow."</i>
 </p>
