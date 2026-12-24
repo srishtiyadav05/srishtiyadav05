@@ -6,12 +6,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=600&height=60&lines=Java+Developer;Full+Stack+Explorer;Problem+Solver;Creative+Thinker" />
 </p>
-
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=srishtiyadav05&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=srishtiyadav05&label=PROFILE+VIEWS&color=blueviolet&style=flat-square" alt="Profile Views"/>
 </p>
-
 
 ## 🌸 About Me
 
