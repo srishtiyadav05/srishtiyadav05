@@ -96,19 +96,23 @@ A mood-based music recommendation project that connects emotions with music disc
 
 ---
 
+---
+
 <h2 align="center">🌃 My Coding Journey</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=srishtiyadav05&bg_color=0d1117&color=e6edf3&line=bc8cff&point=ffffff&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=srishtiyadav05&theme=tokyo-night&hide_border=true&area=true"
     width="100%"
-    alt="Srishti's GitHub Contribution Activity"
+    alt="Srishti's GitHub Activity Graph"
   />
 </p>
 
 <p align="center">
   <i>"Every commit is a step towards something bigger."</i>
 </p>
+
+---
 
 
 ## 🤝 Let's Connect!
